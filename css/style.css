@@ -53,8 +53,8 @@ h1 { margin: 0; font-size: clamp(54px, 6.2vw, 91px); line-height: 1.04; letter-s
 h1 em { color: var(--accent); font-weight: 500; }
 .intro { max-width: 410px; margin: 25px 0 30px; color: #66635e; font-size: 18px; line-height: 1.75; }
 .text-link { display: inline-flex; align-items: center; gap: 13px; padding-bottom: 7px; border-bottom: 1px solid var(--ink); font-size: 15px; font-weight: 700; }
-.text-link span { color: var(--accent); font-size: 16px; transition: transform .2s ease; }
-.text-link:hover span { transform: translateY(3px); }
+.text-link svg { width: 15px; height: 15px; fill: none; stroke: var(--accent); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s ease; }
+.text-link:hover svg { transform: translateY(3px); }
 .hero-index { position: absolute; bottom: -68px; left: 0; color: var(--muted); font-size: 12px; letter-spacing: .1em; }
 .hero-index i { padding: 0 7px; color: var(--accent); font-style: normal; }
 .featured-art { width: min(100%, 430px); margin: 0 auto; padding: 16px 16px 0; background: #e8e4dc; box-shadow: 0 18px 48px rgba(34, 33, 30, .12); }
